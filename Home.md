@@ -34,3 +34,6 @@ Le programme d’automatisation de gestion d’inventaire a été conçu pour ê
   - Super pratique pour compléter les lignes de code pendant l’écriture.
 - **Matplotlib (Python)** :
   - Génération des graphiques pour rendre les données visuelles et claires.
+
+
+Difficultés: le code généré n'est pas correct pour les recherches je dois ajuster des choses à la main.
