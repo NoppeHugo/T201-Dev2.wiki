@@ -37,3 +37,4 @@ Le programme d’automatisation de gestion d’inventaire a été conçu pour ê
 
 
 Difficultés: le code généré n'est pas correct pour les recherches je dois ajuster des choses à la main.
+Les noms des colones étaient mal définis dans le code donc j'ai du changer ça 
