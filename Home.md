@@ -63,3 +63,11 @@ Le programme d’automatisation de gestion d’inventaire a été conçu pour ê
   - Gestion des caractères spéciaux dans les graphiques (nécessité de configurer la police Unicode).
 - **Exemple d'amélioration** :
   - ChatGPT a généré un script pour l'importation, mais il manquait des validations pour détecter les colonnes manquantes. Cette fonctionnalité a été ajoutée manuellement.
+
+### Vidéo de Démonstation : 
+
+https://github.com/user-attachments/assets/6ccf8141-32fe-47ca-9b9a-2cc946ebcfb7
+
+
+
+
